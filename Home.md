@@ -7,3 +7,5 @@ With xpresso you can:
 * write [pythonic list comprehensions in Java](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-list-comprehensions-in-Java)
 
 * develop [pythonic generators in Java](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-Generators-in-Java)
+
+* [memoize methods of any Java object](https://github.com/WantedTechnologies/xpresso/wiki/Memoize-methods-of-Java-objects)
