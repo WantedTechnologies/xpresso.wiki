@@ -1,4 +1,4 @@
-With [xpresso](https://github.com/WantedTechnologies/xpresso) you can tokenize any English text in Java.
+With [xpresso](https://github.com/WantedTechnologies/xpresso) you can tokenize any English text in Java with a simplicity of [NLTK](http://www.nltk.org).
 
 Tokenization:
 ```
