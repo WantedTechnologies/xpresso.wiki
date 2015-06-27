@@ -32,4 +32,4 @@ With xpresso you can:
 
 * [tokenize English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tokenize-English-text-in-Java)
 
-* perform [part-of-speech tagging of English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/English-POS-tagger-in-Java)
+* perform [part-of-speech tagging of English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/English-POS-tagger-for-Java)
