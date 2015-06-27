@@ -27,3 +27,5 @@ With xpresso you can:
 * [split and join strings in Java like in Python](https://github.com/WantedTechnologies/xpresso/wiki/Join-and-split-strings-in-Java-like-in-Python)
 
 * [transliterate](https://github.com/WantedTechnologies/xpresso/wiki/Transliterate-strings-in-Java) any unicode string in Java or [unidecode](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-unidecode-in-Java) it
+
+* Perform [approximate string comparison and pattern matching in Java](https://github.com/WantedTechnologies/xpresso/wiki/Perform-approximate-string-comparison-and-pattern-matching-in-Java)
