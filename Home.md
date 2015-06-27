@@ -23,3 +23,5 @@ With xpresso you can:
 * benefit from an [easy, python-like CSV file input and output in Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-CSV-file-input-and-output-in-Java)
 
 * use the most [easy to use and intuitive MySQL interface for Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-and-intuitive-MySQL-interface-for-Java)
+
+* [split and join strings in Java like in Python](https://github.com/WantedTechnologies/xpresso/wiki/Join-and-split-strings-in-Java-like-in-Python)
