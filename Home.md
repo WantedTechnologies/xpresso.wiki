@@ -29,3 +29,5 @@ With xpresso you can:
 * [transliterate](https://github.com/WantedTechnologies/xpresso/wiki/Transliterate-strings-in-Java) any unicode string in Java or [unidecode](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-unidecode-in-Java) it
 
 * Perform [approximate string comparison and pattern matching in Java](https://github.com/WantedTechnologies/xpresso/wiki/Perform-approximate-string-comparison-and-pattern-matching-in-Java)
+
+* [tokenize English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tokenize-English-text-in-Java)
