@@ -18,6 +18,8 @@ With xpresso you can:
 
 * implement [Golang-like concurrency in Java](https://github.com/WantedTechnologies/xpresso/wiki/Golang-like-concurrency-in-Java)
 
+* do [MapReduce on a multi-core machine](https://github.com/WantedTechnologies/xpresso/wiki/MapReduce-in-Java-for-multi-core)
+
 * have an [intuitive and fast JSON input/output in Java](https://github.com/WantedTechnologies/xpresso/wiki/JSON-input-output-in-Java)
 
 * benefit from an [easy, python-like CSV file input and output in Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-CSV-file-input-and-output-in-Java)
@@ -33,3 +35,5 @@ With xpresso you can:
 * [tokenize English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tokenize-English-text-in-Java)
 
 * perform [part-of-speech tagging of English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/English-POS-tagger-for-Java)
+
+* do Map/Reduce on multicore in Java
