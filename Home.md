@@ -19,3 +19,5 @@ With xpresso you can:
 * implement [Golang-like concurrency in Java](https://github.com/WantedTechnologies/xpresso/wiki/Golang-like-concurrency-in-Java)
 
 * have an [intuitive and fast JSON input/output in Java](https://github.com/WantedTechnologies/xpresso/wiki/JSON-input-output-in-Java)
+
+* benefit from an [easy, python-like CSV file input and output in Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-CSV-file-input-and-output-in-Java)
