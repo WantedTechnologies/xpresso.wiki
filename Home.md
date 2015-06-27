@@ -13,3 +13,5 @@ With xpresso you can:
 * work with a [slicable and iterable string type in Java](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-slicable-and-iterable-string-type-in-Java)
 
 * [Open a file in Java in one short and clear line of code](https://github.com/WantedTechnologies/xpresso/wiki/Open-a-file-in-Java-in-one-short-line-of-code)
+
+* have [tuples in java](https://github.com/WantedTechnologies/xpresso/wiki/Tuples-in-Java)
