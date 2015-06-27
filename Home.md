@@ -14,4 +14,4 @@ With xpresso you can:
 
 * [Open a file in Java in one short and clear line of code](https://github.com/WantedTechnologies/xpresso/wiki/Open-a-file-in-Java-in-one-short-line-of-code)
 
-* have [tuples in java](https://github.com/WantedTechnologies/xpresso/wiki/Tuples-in-Java)
+* have [tuples in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tuples-in-Java)
