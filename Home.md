@@ -21,3 +21,5 @@ With xpresso you can:
 * have an [intuitive and fast JSON input/output in Java](https://github.com/WantedTechnologies/xpresso/wiki/JSON-input-output-in-Java)
 
 * benefit from an [easy, python-like CSV file input and output in Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-CSV-file-input-and-output-in-Java)
+
+* use the most [easy to use and intuitive MySQL interface for Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-and-intuitive-MySQL-interface-for-Java)
