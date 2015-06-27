@@ -25,3 +25,5 @@ With xpresso you can:
 * use the most [easy to use and intuitive MySQL interface for Java](https://github.com/WantedTechnologies/xpresso/wiki/Easy-and-intuitive-MySQL-interface-for-Java)
 
 * [split and join strings in Java like in Python](https://github.com/WantedTechnologies/xpresso/wiki/Join-and-split-strings-in-Java-like-in-Python)
+
+* [transliterate any unicode string in Java](https://github.com/WantedTechnologies/xpresso/wiki/Transliterate-strings-in-Java)
