@@ -17,3 +17,5 @@ With xpresso you can:
 * have [tuples in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tuples-in-Java)
 
 * implement [Golang-like concurrency in Java](https://github.com/WantedTechnologies/xpresso/wiki/Golang-like-concurrency-in-Java)
+
+* have an [intuitive and fast JSON input/output in Java](https://github.com/WantedTechnologies/xpresso/wiki/JSON-input-output-in-Java)
