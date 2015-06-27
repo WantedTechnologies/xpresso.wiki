@@ -9,3 +9,5 @@ With xpresso you can:
 * develop [pythonic generators in Java](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-Generators-in-Java)
 
 * [memoize methods of any Java object](https://github.com/WantedTechnologies/xpresso/wiki/Memoize-methods-of-Java-objects)
+
+* work with a [slicable and iterable string type in Java](https://github.com/WantedTechnologies/xpresso/wiki/Python-like-slicable-and-iterable-string-type-in-Java)
