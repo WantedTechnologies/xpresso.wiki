@@ -36,4 +36,4 @@ With xpresso you can:
 
 * perform [part-of-speech tagging of English text in Java](https://github.com/WantedTechnologies/xpresso/wiki/English-POS-tagger-for-Java)
 
-* do Map/Reduce on multicore in Java
+* do [MapReduce on multicore in Java](https://github.com/WantedTechnologies/xpresso/wiki/MapReduce-in-Java-for-multi-core)
