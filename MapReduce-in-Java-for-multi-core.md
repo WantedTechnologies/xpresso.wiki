@@ -28,7 +28,7 @@ Our mapper does the transformation of the case as described above, and our reduc
 Our MapReduce setup is now ready, so let's start crunching:
 ```
 x.timer.start();
-x.print(x.<String,String,String>MapReduce(x.list("Map","aNd","ReDuce","arE","aWEsome")).map(mapper).reduce(reducer), x.timer.stop());
+x.print(x.<String,String,String>MapReduce(elements).map(mapper).reduce(reducer), x.timer.stop());
 
 Console:
 {upper:AND~AWESOME~ARE, lower:reduce~map}
