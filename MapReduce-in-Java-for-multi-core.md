@@ -1,3 +1,5 @@
+With [xpresso](https://github.com/WantedTechnologies/xpresso) you can easily define and run MapReduce jobs on a multi-core machine to parallelize time-consuming crunching.
+
 Let's assume that we have a list of elements we want to process:
 ```
 list<String> elements = x.list("Map","aNd","ReDuce","arE","aWEsome");
