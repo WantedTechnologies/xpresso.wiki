@@ -1,0 +1,55 @@
+With [xpresso](https://github.com/WantedTechnologies/xpresso) you can deploy a web service in Java in no time.
+
+Let's suppose we have an object of a class SomeMath which have two methods we would like to publish as web services, getSum and getProduct:
+```
+public class SomeClass() {
+	public Double getSum(Double[] values) {
+		return x.sum(values);
+	}
+	public Double getProduct(Double x, Double y) {
+		return x * y;
+	}
+	public Double anotherMethod(Double somethingElse) {
+		return somethingElse;
+	}
+}
+```
+
+In order to convert our SomeMath class into a web service, we simply need to first annotate our two methods we want to call from the network and then start our web service:
+
+```
+public class SomeClass() {
+	public Double getSum(@ExposeAs("values") Double[] values) {
+		return x.sum(values);
+	}
+	public Double getProduct(@ExposeAs("x") Double x, @ExposeAs("y") Double y) {
+		return x * y;
+	}
+	public Double anotherMethod(Double somethingElse) {
+		return somethingElse;
+	}
+}
+
+WebService ws = x.WebService(new SomeClass(), 8080).start();
+```
+
+That's all! Our web service is up and running. Let's test it. Open the following url in your browser:
+```
+http://localhost:8080/SomeClass/getSum?values=5&values=6&values=7
+```
+
+The output:
+```
+18.0
+```
+Now open the following url:
+```
+http://localhost:8080/SomeClass/getProduct?x=5&y=10
+```
+
+The output:
+```
+50.0
+```
+
+If a method returns an output type of more complex classes such as Java's standard Map and List, or xpresso's own list and dict will be a corresponding JSON string.
