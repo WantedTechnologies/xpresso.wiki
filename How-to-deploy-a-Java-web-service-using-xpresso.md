@@ -52,4 +52,4 @@ The output:
 50.0
 ```
 
-If a method returns an output type of more complex classes such as Java's standard Map and List, or xpresso's own list and dict will be a corresponding JSON string.
+If a method returns an output type of more complex classes such as Java's standard Map and List, or xpresso's own list and dict, the output will be a corresponding JSON string.
