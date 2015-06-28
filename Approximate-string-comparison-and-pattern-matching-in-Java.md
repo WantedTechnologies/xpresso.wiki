@@ -1,4 +1,4 @@
-With [xpresso](https://github.com/WantedTechnologies/xpresso) you can perform an approximate string comparison and pattern matching in Java.
+With [xpresso](https://github.com/WantedTechnologies/xpresso) you can perform an approximate string comparison and pattern matching in Java using the Python's [FuzzyWuzzy algorithm](https://github.com/seatgeek/fuzzywuzzy).
 
 Approximate string comparison:
 ```
