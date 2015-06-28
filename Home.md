@@ -16,6 +16,8 @@ With xpresso you can:
 
 * have [tuples in Java](https://github.com/WantedTechnologies/xpresso/wiki/Tuples-in-Java)
 
+* deploy a [Java web service](https://github.com/WantedTechnologies/xpresso/wiki/How-to-deploy-a-Java-web-service-using-xpresso) in no time
+
 * implement [Golang-like concurrency in Java](https://github.com/WantedTechnologies/xpresso/wiki/Golang-like-concurrency-in-Java)
 
 * do [MapReduce on a multi-core machine](https://github.com/WantedTechnologies/xpresso/wiki/MapReduce-in-Java-for-multi-core)
