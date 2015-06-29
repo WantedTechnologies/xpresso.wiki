@@ -15,7 +15,7 @@ public class SomeClass() {
 }
 ```
 
-In order to convert our SomeMath class into a web service, we simply need to first annotate our two methods we want to call from the network and then start our web service:
+In order to convert our SomeMath class into a web service, we simply need to first annotate our two methods that we want to call from the network (getSum and getProduct) and then start our web service:
 
 ```
 public class SomeClass() {
