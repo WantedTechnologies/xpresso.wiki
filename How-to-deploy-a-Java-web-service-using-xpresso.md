@@ -30,7 +30,7 @@ public class SomeClass() {
 	}
 }
 
-WebService ws = x.WebService(new SomeClass(), 8080).start();
+WebService ws = x.WebService(new SomeMath(), 8080).start();
 ```
 
 That's all! Our web service is up and running. Let's test it. Open the following url in your browser:
