@@ -1,7 +1,7 @@
 With [xpresso](https://github.com/WantedTechnologies/xpresso) you can deploy a web service in Java in no time.
 
 Let's suppose we have an object of a class SomeMath which has two methods we would like to publish on the network as web services, getSum and getProduct:
-```
+```java
 public class SomeMath() {
 	public Double getSum(Double[] values) { //we want to publish this one
 		return x.sum(values);
@@ -17,7 +17,7 @@ public class SomeMath() {
 
 In order to convert our SomeMath class into a web service, we simply need to first annotate our two methods with the @ExposeAs annotation and then start our web service:
 
-```
+```java
 public class SomeMath() {
 	public Double getSum(@ExposeAs("values") Double[] values) {
 		return x.sum(values);
