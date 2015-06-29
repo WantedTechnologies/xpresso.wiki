@@ -1,12 +1,25 @@
 With [xpresso](https://github.com/WantedTechnologies/xpresso) you can perform an approximate string comparison and pattern matching in Java using the Python's [FuzzyWuzzy algorithm](https://github.com/seatgeek/fuzzywuzzy).
 
+By the way, xpresso has all string comparison methods of FuzzyWuzzy:
+
+```
+import com.wantedtech.common.xpresso.strings.FuzzyWuzzy;
+
+x.assertTrue(FuzzyWuzzy.ratio("this is a test", "this is a test!") == 97);
+x.assertTrue(FuzzyWuzzy.partial_ratio("this is a test", "this is a test!") == 100);
+x.assertTrue(FuzzyWuzzy.ratio("fuzzy wuzzy was a bear", "wuzzy fuzzy was a bear") == 91);
+x.assertTrue(FuzzyWuzzy.token_sort_ratio("fuzzy wuzzy was a bear", "wuzzy fuzzy was a bear", null) == 100);
+x.assertTrue(FuzzyWuzzy.token_sort_ratio("fuzzy was a bear", "fuzzy fuzzy was a bear", null) == 84);
+x.assertTrue(FuzzyWuzzy.token_set_ratio("fuzzy was a bear", "fuzzy fuzzy was a bear", null) == 100);
+```
+
 Approximate string comparison:
 ```
 x.print(x.String("Hello World").similarity("Hello Wold!"))
 
 Console: 91
 ```
-The output is 100% compatible with [FuzzyWuzzy](https://github.com/seatgeek/fuzzywuzzy).
+The output is that of the ``fuzz.ratio`` function of [FuzzyWuzzy](https://github.com/seatgeek/fuzzywuzzy).
 
 Approximate pattern matching:
 ```
