@@ -6,7 +6,7 @@ x.print(x.String("Hello World").similarity("Hello Wold!"))
 
 Console: 91
 ```
-The output ratio value is the same as that of the ``fuzz.ratio`` function of [FuzzyWuzzy](https://github.com/seatgeek/fuzzywuzzy).
+The output similarity value is the same as that of the ``fuzz.ratio`` function of [FuzzyWuzzy](https://github.com/seatgeek/fuzzywuzzy).
 
 By the way, xpresso has all string comparison methods of FuzzyWuzzy:
 ```
