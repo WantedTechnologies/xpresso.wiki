@@ -53,3 +53,5 @@ The output:
 ```
 
 If a method returns an output type of more complex classes such as Java's standard Map and List, or xpresso's own list and dict, the output will be a corresponding JSON string.
+
+You can set the number of concurrent threads for your ``ws`` web service by calling ``ws.setMaximumConcurrentThreads(intValue)``
